@@ -90,16 +90,80 @@ a {
     background-color: #daa520;
 }
 .titulo {
-    font-size: 48px;
+    font-size: 52px;
     margin-top: 30px;
     color: #ffc800;
-    background-color: rgba(10, 12, 24, 0.6);
+    text-shadow: 0 0 14px #ff8a00, 0.08em 0.08em 0.15em #000;
+    background-color: rgba(10, 12, 24, 0.65);
+    border-bottom: 3px solid #ff8a00;
     padding: 12px 0;
 }
 
 .panel {
-    background-color: rgba(10, 12, 24, 0.6);
+    color: #fff3d1;
+    background-color: rgba(10, 12, 24, 0.65);
+    border-top: 2px solid #ff8a00;
     padding: 14px 0;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background-color: #ff8a00;
+}
+
+.barra {
+    width: 60%;
+    height: 22px;
+    margin: 0 auto;
+    overflow: hidden;
+    background-color: rgba(10, 12, 24, 0.75);
+    border: 2px solid #ffc800;
+    border-radius: 12px;
+}
+
+.barra div {
+    height: 100%;
+    width: 0;
+    border-radius: 10px;
+    background-color: #ff8a00;
+    background-image: -webkit-linear-gradient(left, #ff8a00, #ffc800);
+    background-image: linear-gradient(to right, #ff8a00, #ffc800);
+    -webkit-transition: width 0.4s;
+    transition: width 0.4s;
+}
+
+.barra div.indef {
+    width: 30%;
+    -webkit-animation: mover 1.4s linear infinite;
+    animation: mover 1.4s linear infinite;
+}
+
+.barra div.ok {
+    width: 100%;
+    -webkit-animation: none;
+    animation: none;
+    background-color: #3ddc84;
+    background-image: -webkit-linear-gradient(left, #3ddc84, #b6ff6a);
+    background-image: linear-gradient(to right, #3ddc84, #b6ff6a);
+}
+
+.barra div.fail {
+    width: 100%;
+    -webkit-animation: none;
+    animation: none;
+    background-color: #ff3c3c;
+    background-image: none;
+}
+
+@-webkit-keyframes mover {
+    0% { margin-left: -30%; }
+    100% { margin-left: 100%; }
+}
+
+@keyframes mover {
+    0% { margin-left: -30%; }
+    100% { margin-left: 100%; }
 }
 
 .gracias {
@@ -110,5 +174,11 @@ a {
     margin: 0;
     padding: 8px 0;
     font-size: 20px;
-    background-color: rgba(10, 12, 24, 0.6);
+    color: #fff3d1;
+    border-top: 2px solid #ff8a00;
+    background-color: rgba(10, 12, 24, 0.7);
+}
+
+.gracias a {
+    color: #ffc800 !important;
 }
